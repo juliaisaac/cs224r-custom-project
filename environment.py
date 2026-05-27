@@ -88,7 +88,12 @@ class CreatorOptimizationEnv:
         # Convert action to weights
         # w_new = w_old * exp(a) preserves multiplicative structure
         old_weights = self.simulator.weights.copy()
-        new_weights = old_weights * np.exp(action)
+
+        multiplier = 1.0 + 0.1 * np.tanh(action)
+        new_weights = old_weights * multiplier
+        
+        # And normalize
+        new_weights = new_weights / (np.sum(new_weights) + 1e-8)
         
         # Step simulator
         outcome = self.simulator.step(new_weights)

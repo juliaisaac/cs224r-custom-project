@@ -1,0 +1,75 @@
+WandB run initialized: project=custom-project, name=test-eval
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 1000000 epochs
+
+
+[Eval at epoch 1000]
+Eval Welfare: -33.0399
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-29.8605, Baseline=-41.7928, Δ=+11.9323 (+28.6%)
+avg_fairness_gap    : RL= 7.5137, Baseline= 8.4264, Δ=+0.9127 (+10.8%)
+avg_spread          : RL= 2.0416, Baseline= 2.1025, Δ=+0.0609 (+2.9%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-33.1428, Baseline=-54.4243, Δ=+21.2815 (+39.1%)
+avg_fairness_gap    : RL= 8.2634, Baseline= 8.2611, Δ=-0.0024 (-0.0%)
+avg_spread          : RL= 2.2139, Baseline= 2.4030, Δ=+0.1891 (+7.9%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-13.9517, Baseline=-19.2272, Δ=+5.2755 (+27.4%)
+avg_fairness_gap    : RL= 5.6873, Baseline= 3.7692, Δ=-1.9181 (-50.9%)
+avg_spread          : RL= 1.3131, Baseline= 1.0340, Δ=-0.2792 (-27.0%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 1000/1000000 — avg_reward=-44.0466, avg_welfare=-44.0466, avg_fairness=10.6633, ETA=20368.9m
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    new_weights = new_weights / (np.sum(new_weights) + 1e-8)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 305, in step
+    relevances_all = np.array(
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    new_weights = new_weights / (np.sum(new_weights) + 1e-8)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 305, in step
+    relevances_all = np.array(
+KeyboardInterrupt

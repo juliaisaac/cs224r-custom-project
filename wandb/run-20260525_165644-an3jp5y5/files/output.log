@@ -1,0 +1,49 @@
+WandB run initialized: project=custom-project, name=run1
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 100000 epochs
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 349, in <module>
+    agent.select_action,
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 264, in run_comparison
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 97, in train_ppo_agent
+    episode_log_probs = []
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 257, in reach_equilibrium
+    improved = self._local_search_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 165, in _local_search_step
+    new_utility = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 143, in _compute_creator_utility
+    relevances_all = relevances_all - np.max(relevances_all)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 3164, in max
+    return _wrapreduction(a, np.maximum, 'max', axis, None, out,
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 349, in <module>
+    agent.select_action,
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 264, in run_comparison
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 97, in train_ppo_agent
+    episode_log_probs = []
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 257, in reach_equilibrium
+    improved = self._local_search_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 165, in _local_search_step
+    new_utility = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 143, in _compute_creator_utility
+    relevances_all = relevances_all - np.max(relevances_all)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 3164, in max
+    return _wrapreduction(a, np.maximum, 'max', axis, None, out,
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+KeyboardInterrupt

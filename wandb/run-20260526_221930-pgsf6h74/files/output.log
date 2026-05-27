@@ -1,0 +1,106 @@
+WandB run initialized: project=custom-project, name=test-normalized
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 1000000 epochs
+
+[Progress] Epoch 100/1000000 — avg_reward=0.1098, avg_welfare=0.1098, avg_fairness=0.0927, ETA=14090.7m
+[Progress] Epoch 200/1000000 — avg_reward=0.1348, avg_welfare=0.1348, avg_fairness=0.1165, ETA=9979.0m
+[Progress] Epoch 300/1000000 — avg_reward=0.1436, avg_welfare=0.1436, avg_fairness=0.1249, ETA=8375.2m
+[Progress] Epoch 400/1000000 — avg_reward=0.1482, avg_welfare=0.1482, avg_fairness=0.1293, ETA=7546.7m
+[Progress] Epoch 500/1000000 — avg_reward=0.1512, avg_welfare=0.1512, avg_fairness=0.1321, ETA=7177.2m
+[Progress] Epoch 600/1000000 — avg_reward=0.1533, avg_welfare=0.1533, avg_fairness=0.1341, ETA=6938.0m
+[Progress] Epoch 700/1000000 — avg_reward=0.1554, avg_welfare=0.1554, avg_fairness=0.1355, ETA=6697.1m
+[Progress] Epoch 800/1000000 — avg_reward=0.1569, avg_welfare=0.1569, avg_fairness=0.1366, ETA=6648.4m
+[Progress] Epoch 900/1000000 — avg_reward=0.1582, avg_welfare=0.1582, avg_fairness=0.1374, ETA=6506.9m
+
+[Eval at epoch 1000]
+Eval Welfare: 0.0198
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=  0.0339, Baseline=  0.0248, Δ=+0.0091 (+36.9%)
+avg_fairness_gap    : RL= 0.0139, Baseline= 0.0054, Δ=-0.0085 (-157.8%)
+avg_spread          : RL= 0.0035, Baseline= 0.0014, Δ=-0.0020 (-141.3%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=  0.0135, Baseline=  0.0189, Δ=-0.0054 (-28.4%)
+avg_fairness_gap    : RL= 0.0023, Baseline= 0.0062, Δ=+0.0039 (+62.7%)
+avg_spread          : RL= 0.0006, Baseline= 0.0016, Δ=+0.0010 (+61.4%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=  0.0337, Baseline=  0.0529, Δ=-0.0192 (-36.3%)
+avg_fairness_gap    : RL= 0.0072, Baseline= 0.0125, Δ=+0.0053 (+42.1%)
+avg_spread          : RL= 0.0018, Baseline= 0.0037, Δ=+0.0019 (+51.0%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 1000/1000000 — avg_reward=0.1594, avg_welfare=0.1594, avg_fairness=0.1380, ETA=15473.7m
+[Progress] Epoch 1100/1000000 — avg_reward=0.1560, avg_welfare=0.1560, avg_fairness=0.1338, ETA=15340.1m
+[Progress] Epoch 1200/1000000 — avg_reward=0.1468, avg_welfare=0.1468, avg_fairness=0.1236, ETA=14918.2m
+[Progress] Epoch 1300/1000000 — avg_reward=0.1392, avg_welfare=0.1392, avg_fairness=0.1150, ETA=14218.9m
+[Progress] Epoch 1400/1000000 — avg_reward=0.1328, avg_welfare=0.1328, avg_fairness=0.1077, ETA=13622.0m
+[Progress] Epoch 1500/1000000 — avg_reward=0.1272, avg_welfare=0.1272, avg_fairness=0.1014, ETA=13069.2m
+[Progress] Epoch 1600/1000000 — avg_reward=0.1224, avg_welfare=0.1224, avg_fairness=0.0958, ETA=12559.8m
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    parser.add_argument("--eval-frequency", type=int, default=1000, help="Evaluate every N epochs (default: num_epochs//5)")
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    if eval_frequency is None:
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    # Step environment
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 309, in step
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 309, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 104, in _compute_relevance
+    d2 = np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    parser.add_argument("--eval-frequency", type=int, default=1000, help="Evaluate every N epochs (default: num_epochs//5)")
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    if eval_frequency is None:
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    # Step environment
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 309, in step
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 309, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 104, in _compute_relevance
+    d2 = np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+KeyboardInterrupt

@@ -95,11 +95,14 @@ class Simulator:
     
     def _compute_relevance(self, creator_pos: np.ndarray, group_centroid: np.ndarray) -> float:
         """
-        Compute relevance score as negative squared Euclidean distance.
-        
-        σ_i,g = -||s_i - x_g||²
+        Compute relevance score normalized to [0, 1].
+
+        We map squared distance to a similarity in (0, 1] with the transform
+        σ(s, x) = 1 / (1 + ||s - x||^2), so σ=1 when distance=0 and approaches 0
+        as distance grows.
         """
-        return -np.sum((creator_pos - group_centroid) ** 2)
+        d2 = np.sum((creator_pos - group_centroid) ** 2)
+        return 1.0 / (1.0 + d2)
     
     def _compute_matching_probabilities(self, creator_idx: int) -> np.ndarray:
         """

@@ -1,0 +1,780 @@
+WandB run initialized: project=custom-project, name=test-eval
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 1000000 epochs
+
+[Progress] Epoch 100/1000000 — avg_reward=-49.0582, avg_welfare=-49.0582, avg_fairness=12.7095, ETA=16824.0m
+[Progress] Epoch 200/1000000 — avg_reward=-59.0988, avg_welfare=-59.0988, avg_fairness=14.7422, ETA=15344.2m
+[Progress] Epoch 300/1000000 — avg_reward=-44.4157, avg_welfare=-44.4157, avg_fairness=11.4201, ETA=12458.0m
+[Progress] Epoch 400/1000000 — avg_reward=-37.1062, avg_welfare=-37.1062, avg_fairness=9.7522, ETA=10592.6m
+[Progress] Epoch 500/1000000 — avg_reward=-32.7138, avg_welfare=-32.7138, avg_fairness=8.7562, ETA=9454.9m
+[Progress] Epoch 600/1000000 — avg_reward=-29.7976, avg_welfare=-29.7976, avg_fairness=8.0901, ETA=8728.0m
+[Progress] Epoch 700/1000000 — avg_reward=-27.7647, avg_welfare=-27.7647, avg_fairness=7.6370, ETA=8178.7m
+[Progress] Epoch 800/1000000 — avg_reward=-26.2530, avg_welfare=-26.2530, avg_fairness=7.2992, ETA=7764.0m
+[Progress] Epoch 900/1000000 — avg_reward=-25.0722, avg_welfare=-25.0722, avg_fairness=7.0442, ETA=7430.5m
+
+[Eval at epoch 1000]
+Eval Welfare: -43.4208
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-41.7526, Baseline=-30.1214, Δ=-11.6312 (-38.6%)
+avg_fairness_gap    : RL= 9.7568, Baseline= 5.4491, Δ=-4.3077 (-79.1%)
+avg_spread          : RL= 2.5145, Baseline= 1.7122, Δ=-0.8022 (-46.9%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-39.6878, Baseline=-28.9791, Δ=-10.7087 (-37.0%)
+avg_fairness_gap    : RL= 6.6929, Baseline= 6.3915, Δ=-0.3014 (-4.7%)
+avg_spread          : RL= 2.1703, Baseline= 1.7596, Δ=-0.4107 (-23.3%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-33.7994, Baseline=-61.9503, Δ=+28.1509 (+45.4%)
+avg_fairness_gap    : RL= 7.7142, Baseline=13.5349, Δ=+5.8207 (+43.0%)
+avg_spread          : RL= 1.9946, Baseline= 3.7285, Δ=+1.7338 (+46.5%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 1000/1000000 — avg_reward=-24.1283, avg_welfare=-24.1283, avg_fairness=6.8401, ETA=16003.9m
+[Progress] Epoch 1100/1000000 — avg_reward=-23.3589, avg_welfare=-23.3589, avg_fairness=6.6722, ETA=14967.8m
+[Progress] Epoch 1200/1000000 — avg_reward=-22.7286, avg_welfare=-22.7286, avg_fairness=6.5363, ETA=14113.1m
+[Progress] Epoch 1300/1000000 — avg_reward=-22.1973, avg_welfare=-22.1973, avg_fairness=6.4177, ETA=13389.5m
+[Progress] Epoch 1400/1000000 — avg_reward=-21.7338, avg_welfare=-21.7338, avg_fairness=6.3087, ETA=12763.2m
+[Progress] Epoch 1500/1000000 — avg_reward=-21.3240, avg_welfare=-21.3240, avg_fairness=6.2066, ETA=12219.8m
+[Progress] Epoch 1600/1000000 — avg_reward=-20.9671, avg_welfare=-20.9671, avg_fairness=6.1174, ETA=11743.8m
+[Progress] Epoch 1700/1000000 — avg_reward=-20.6535, avg_welfare=-20.6535, avg_fairness=6.0386, ETA=11325.3m
+[Progress] Epoch 1800/1000000 — avg_reward=-20.3755, avg_welfare=-20.3755, avg_fairness=5.9686, ETA=10945.8m
+[Progress] Epoch 1900/1000000 — avg_reward=-20.1304, avg_welfare=-20.1304, avg_fairness=5.9130, ETA=10610.6m
+
+[Eval at epoch 2000]
+Eval Welfare: -15.4937
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-22.2013, Baseline=-25.2419, Δ=+3.0406 (+12.0%)
+avg_fairness_gap    : RL= 3.7742, Baseline= 5.0063, Δ=+1.2321 (+24.6%)
+avg_spread          : RL= 0.9970, Baseline= 1.2404, Δ=+0.2434 (+19.6%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-49.5694, Baseline=-49.2323, Δ=-0.3371 (-0.7%)
+avg_fairness_gap    : RL=12.6626, Baseline=19.7611, Δ=+7.0985 (+35.9%)
+avg_spread          : RL= 3.4442, Baseline= 4.7745, Δ=+1.3303 (+27.9%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-36.6247, Baseline=-36.4607, Δ=-0.1640 (-0.4%)
+avg_fairness_gap    : RL= 8.2486, Baseline=15.7054, Δ=+7.4568 (+47.5%)
+avg_spread          : RL= 2.0949, Baseline= 3.4974, Δ=+1.4025 (+40.1%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 2000/1000000 — avg_reward=-19.9110, avg_welfare=-19.9110, avg_fairness=5.8648, ETA=14729.4m
+[Progress] Epoch 2100/1000000 — avg_reward=-19.7133, avg_welfare=-19.7133, avg_fairness=5.8211, ETA=14255.3m
+[Progress] Epoch 2200/1000000 — avg_reward=-19.5346, avg_welfare=-19.5346, avg_fairness=5.7814, ETA=13819.7m
+[Progress] Epoch 2300/1000000 — avg_reward=-19.3719, avg_welfare=-19.3719, avg_fairness=5.7451, ETA=13423.6m
+[Progress] Epoch 2400/1000000 — avg_reward=-19.2233, avg_welfare=-19.2233, avg_fairness=5.7104, ETA=13062.5m
+[Progress] Epoch 2500/1000000 — avg_reward=-19.0826, avg_welfare=-19.0826, avg_fairness=5.6728, ETA=12731.9m
+[Progress] Epoch 2600/1000000 — avg_reward=-18.9542, avg_welfare=-18.9542, avg_fairness=5.6382, ETA=12425.0m
+[Progress] Epoch 2700/1000000 — avg_reward=-18.8340, avg_welfare=-18.8340, avg_fairness=5.6061, ETA=12143.9m
+[Progress] Epoch 2800/1000000 — avg_reward=-18.7216, avg_welfare=-18.7216, avg_fairness=5.5770, ETA=11882.2m
+[Progress] Epoch 2900/1000000 — avg_reward=-18.6173, avg_welfare=-18.6173, avg_fairness=5.5526, ETA=11637.3m
+
+[Eval at epoch 3000]
+Eval Welfare: -37.1348
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-37.1254, Baseline=-44.8326, Δ=+7.7073 (+17.2%)
+avg_fairness_gap    : RL=12.2880, Baseline=12.4851, Δ=+0.1971 (+1.6%)
+avg_spread          : RL= 2.8529, Baseline= 3.0618, Δ=+0.2089 (+6.8%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-36.8378, Baseline=-28.5769, Δ=-8.2608 (-28.9%)
+avg_fairness_gap    : RL= 7.2356, Baseline= 6.3558, Δ=-0.8798 (-13.8%)
+avg_spread          : RL= 2.2228, Baseline= 1.7425, Δ=-0.4803 (-27.6%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-20.1608, Baseline=-14.4052, Δ=-5.7556 (-40.0%)
+avg_fairness_gap    : RL= 5.0608, Baseline= 2.4811, Δ=-2.5797 (-104.0%)
+avg_spread          : RL= 1.3437, Baseline= 0.6610, Δ=-0.6827 (-103.3%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 3000/1000000 — avg_reward=-18.5207, avg_welfare=-18.5207, avg_fairness=5.5297, ETA=14451.8m
+[Progress] Epoch 3100/1000000 — avg_reward=-18.4315, avg_welfare=-18.4315, avg_fairness=5.5084, ETA=14141.8m
+[Progress] Epoch 3200/1000000 — avg_reward=-18.3492, avg_welfare=-18.3492, avg_fairness=5.4884, ETA=13847.6m
+[Progress] Epoch 3300/1000000 — avg_reward=-18.2728, avg_welfare=-18.2728, avg_fairness=5.4696, ETA=13574.2m
+[Progress] Epoch 3400/1000000 — avg_reward=-18.2025, avg_welfare=-18.2025, avg_fairness=5.4519, ETA=13316.4m
+[Progress] Epoch 3500/1000000 — avg_reward=-18.1371, avg_welfare=-18.1371, avg_fairness=5.4352, ETA=13072.8m
+[Progress] Epoch 3600/1000000 — avg_reward=-18.0762, avg_welfare=-18.0762, avg_fairness=5.4194, ETA=12842.8m
+[Progress] Epoch 3700/1000000 — avg_reward=-18.0197, avg_welfare=-18.0197, avg_fairness=5.4045, ETA=12623.4m
+[Progress] Epoch 3800/1000000 — avg_reward=-17.9669, avg_welfare=-17.9669, avg_fairness=5.3904, ETA=12415.7m
+[Progress] Epoch 3900/1000000 — avg_reward=-17.9185, avg_welfare=-17.9185, avg_fairness=5.3770, ETA=12218.9m
+
+[Eval at epoch 4000]
+Eval Welfare: -17.2803
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-15.2039, Baseline=-35.4849, Δ=+20.2810 (+57.2%)
+avg_fairness_gap    : RL= 3.8331, Baseline= 5.2852, Δ=+1.4521 (+27.5%)
+avg_spread          : RL= 1.0228, Baseline= 1.6109, Δ=+0.5881 (+36.5%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-62.8868, Baseline=-41.2593, Δ=-21.6275 (-52.4%)
+avg_fairness_gap    : RL=24.9407, Baseline=16.9273, Δ=-8.0134 (-47.3%)
+avg_spread          : RL= 5.9973, Baseline= 4.0727, Δ=-1.9245 (-47.3%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-50.2565, Baseline=-69.0731, Δ=+18.8166 (+27.2%)
+avg_fairness_gap    : RL=25.4650, Baseline=14.1944, Δ=-11.2706 (-79.4%)
+avg_spread          : RL= 5.6975, Baseline= 3.9527, Δ=-1.7448 (-44.1%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 4000/1000000 — avg_reward=-17.8734, avg_welfare=-17.8734, avg_fairness=5.3642, ETA=14322.2m
+[Progress] Epoch 4100/1000000 — avg_reward=-17.8309, avg_welfare=-17.8309, avg_fairness=5.3521, ETA=14087.8m
+[Progress] Epoch 4200/1000000 — avg_reward=-17.7924, avg_welfare=-17.7924, avg_fairness=5.3406, ETA=13865.2m
+[Progress] Epoch 4300/1000000 — avg_reward=-17.7573, avg_welfare=-17.7573, avg_fairness=5.3296, ETA=13651.1m
+[Progress] Epoch 4400/1000000 — avg_reward=-17.7266, avg_welfare=-17.7266, avg_fairness=5.3184, ETA=13448.7m
+[Progress] Epoch 4500/1000000 — avg_reward=-17.6991, avg_welfare=-17.6991, avg_fairness=5.3072, ETA=13257.1m
+[Progress] Epoch 4600/1000000 — avg_reward=-17.6735, avg_welfare=-17.6735, avg_fairness=5.2966, ETA=13072.5m
+[Progress] Epoch 4700/1000000 — avg_reward=-17.6496, avg_welfare=-17.6496, avg_fairness=5.2864, ETA=12897.4m
+[Progress] Epoch 4800/1000000 — avg_reward=-17.6278, avg_welfare=-17.6278, avg_fairness=5.2766, ETA=12727.7m
+[Progress] Epoch 4900/1000000 — avg_reward=-17.6081, avg_welfare=-17.6081, avg_fairness=5.2672, ETA=12566.8m
+
+[Eval at epoch 5000]
+Eval Welfare: -17.3138
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-28.7138, Baseline=-13.6989, Δ=-15.0148 (-109.6%)
+avg_fairness_gap    : RL= 7.4977, Baseline= 2.8674, Δ=-4.6303 (-161.5%)
+avg_spread          : RL= 2.0655, Baseline= 0.8484, Δ=-1.2172 (-143.5%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-29.1238, Baseline=-37.1760, Δ=+8.0521 (+21.7%)
+avg_fairness_gap    : RL= 5.4330, Baseline= 7.5847, Δ=+2.1517 (+28.4%)
+avg_spread          : RL= 1.5694, Baseline= 2.4296, Δ=+0.8603 (+35.4%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-26.4695, Baseline=-63.0548, Δ=+36.5853 (+58.0%)
+avg_fairness_gap    : RL= 3.7585, Baseline=11.8197, Δ=+8.0613 (+68.2%)
+avg_spread          : RL= 1.0333, Baseline= 3.6060, Δ=+2.5726 (+71.3%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 5000/1000000 — avg_reward=-17.5908, avg_welfare=-17.5908, avg_fairness=5.2582, ETA=14242.5m
+[Progress] Epoch 5100/1000000 — avg_reward=-17.5753, avg_welfare=-17.5753, avg_fairness=5.2495, ETA=14058.9m
+[Progress] Epoch 5200/1000000 — avg_reward=-17.5623, avg_welfare=-17.5623, avg_fairness=5.2412, ETA=13881.2m
+[Progress] Epoch 5300/1000000 — avg_reward=-17.5520, avg_welfare=-17.5520, avg_fairness=5.2332, ETA=13709.6m
+[Progress] Epoch 5400/1000000 — avg_reward=-17.5446, avg_welfare=-17.5446, avg_fairness=5.2255, ETA=13545.8m
+[Progress] Epoch 5500/1000000 — avg_reward=-17.5403, avg_welfare=-17.5403, avg_fairness=5.2189, ETA=13385.9m
+[Progress] Epoch 5600/1000000 — avg_reward=-17.5380, avg_welfare=-17.5380, avg_fairness=5.2131, ETA=13231.0m
+[Progress] Epoch 5700/1000000 — avg_reward=-17.5379, avg_welfare=-17.5379, avg_fairness=5.2075, ETA=13084.6m
+[Progress] Epoch 5800/1000000 — avg_reward=-17.5384, avg_welfare=-17.5384, avg_fairness=5.2022, ETA=12941.6m
+[Progress] Epoch 5900/1000000 — avg_reward=-17.5402, avg_welfare=-17.5402, avg_fairness=5.1970, ETA=12803.1m
+
+[Eval at epoch 6000]
+Eval Welfare: -53.3525
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-24.7298, Baseline=-53.2660, Δ=+28.5362 (+53.6%)
+avg_fairness_gap    : RL=11.0325, Baseline=10.4001, Δ=-0.6323 (-6.1%)
+avg_spread          : RL= 2.6082, Baseline= 2.9684, Δ=+0.3602 (+12.1%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-45.6901, Baseline=-34.5087, Δ=-11.1815 (-32.4%)
+avg_fairness_gap    : RL= 7.8038, Baseline= 8.2076, Δ=+0.4038 (+4.9%)
+avg_spread          : RL= 2.4319, Baseline= 2.4386, Δ=+0.0068 (+0.3%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-52.5051, Baseline=-81.2803, Δ=+28.7752 (+35.4%)
+avg_fairness_gap    : RL=10.9866, Baseline=18.8945, Δ=+7.9079 (+41.9%)
+avg_spread          : RL= 3.1083, Baseline= 5.5616, Δ=+2.4533 (+44.1%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 6000/1000000 — avg_reward=-17.5438, avg_welfare=-17.5438, avg_fairness=5.1919, ETA=14186.7m
+[Progress] Epoch 6100/1000000 — avg_reward=-17.5489, avg_welfare=-17.5489, avg_fairness=5.1871, ETA=14033.6m
+[Progress] Epoch 6200/1000000 — avg_reward=-17.5557, avg_welfare=-17.5557, avg_fairness=5.1824, ETA=13885.4m
+[Progress] Epoch 6300/1000000 — avg_reward=-17.5636, avg_welfare=-17.5636, avg_fairness=5.1778, ETA=13740.9m
+[Progress] Epoch 6400/1000000 — avg_reward=-17.5735, avg_welfare=-17.5735, avg_fairness=5.1734, ETA=13601.7m
+[Progress] Epoch 6500/1000000 — avg_reward=-17.5851, avg_welfare=-17.5851, avg_fairness=5.1692, ETA=13484.2m
+[Progress] Epoch 6600/1000000 — avg_reward=-17.5984, avg_welfare=-17.5984, avg_fairness=5.1650, ETA=13377.7m
+[Progress] Epoch 6700/1000000 — avg_reward=-17.6128, avg_welfare=-17.6128, avg_fairness=5.1610, ETA=13256.1m
+[Progress] Epoch 6800/1000000 — avg_reward=-17.6286, avg_welfare=-17.6286, avg_fairness=5.1571, ETA=13129.7m
+[Progress] Epoch 6900/1000000 — avg_reward=-17.6456, avg_welfare=-17.6456, avg_fairness=5.1533, ETA=13008.3m
+
+[Eval at epoch 7000]
+Eval Welfare: -31.6131
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-49.6197, Baseline=-66.1297, Δ=+16.5100 (+25.0%)
+avg_fairness_gap    : RL=13.5484, Baseline=14.7527, Δ=+1.2043 (+8.2%)
+avg_spread          : RL= 3.8183, Baseline= 4.0559, Δ=+0.2376 (+5.9%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-70.5221, Baseline=-28.3441, Δ=-42.1780 (-148.8%)
+avg_fairness_gap    : RL=22.3256, Baseline= 8.1509, Δ=-14.1747 (-173.9%)
+avg_spread          : RL= 5.0627, Baseline= 2.0217, Δ=-3.0410 (-150.4%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-49.1068, Baseline=-34.1755, Δ=-14.9314 (-43.7%)
+avg_fairness_gap    : RL=10.1386, Baseline= 8.8896, Δ=-1.2491 (-14.1%)
+avg_spread          : RL= 2.4879, Baseline= 2.2519, Δ=-0.2360 (-10.5%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 7000/1000000 — avg_reward=-17.6637, avg_welfare=-17.6637, avg_fairness=5.1497, ETA=14198.4m
+[Progress] Epoch 7100/1000000 — avg_reward=-17.6820, avg_welfare=-17.6820, avg_fairness=5.1461, ETA=14063.6m
+[Progress] Epoch 7200/1000000 — avg_reward=-17.7012, avg_welfare=-17.7012, avg_fairness=5.1426, ETA=13933.9m
+[Progress] Epoch 7300/1000000 — avg_reward=-17.7209, avg_welfare=-17.7209, avg_fairness=5.1392, ETA=13807.6m
+[Progress] Epoch 7400/1000000 — avg_reward=-17.7420, avg_welfare=-17.7420, avg_fairness=5.1359, ETA=13684.6m
+[Progress] Epoch 7500/1000000 — avg_reward=-17.7644, avg_welfare=-17.7644, avg_fairness=5.1327, ETA=13565.0m
+[Progress] Epoch 7600/1000000 — avg_reward=-17.7879, avg_welfare=-17.7879, avg_fairness=5.1296, ETA=13449.4m
+[Progress] Epoch 7700/1000000 — avg_reward=-17.8122, avg_welfare=-17.8122, avg_fairness=5.1266, ETA=13334.9m
+[Progress] Epoch 7800/1000000 — avg_reward=-17.8377, avg_welfare=-17.8377, avg_fairness=5.1236, ETA=13225.3m
+[Progress] Epoch 7900/1000000 — avg_reward=-17.8636, avg_welfare=-17.8636, avg_fairness=5.1207, ETA=13116.4m
+
+[Eval at epoch 8000]
+Eval Welfare: -35.1084
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-38.9893, Baseline=-16.6088, Δ=-22.3805 (-134.8%)
+avg_fairness_gap    : RL= 9.8175, Baseline= 3.0194, Δ=-6.7981 (-225.2%)
+avg_spread          : RL= 2.4438, Baseline= 0.8548, Δ=-1.5890 (-185.9%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-66.1441, Baseline=-40.7218, Δ=-25.4223 (-62.4%)
+avg_fairness_gap    : RL= 9.9851, Baseline=13.7979, Δ=+3.8128 (+27.6%)
+avg_spread          : RL= 2.8508, Baseline= 3.1175, Δ=+0.2668 (+8.6%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-16.2621, Baseline=-42.9458, Δ=+26.6837 (+62.1%)
+avg_fairness_gap    : RL= 2.7229, Baseline= 8.0194, Δ=+5.2965 (+66.0%)
+avg_spread          : RL= 0.8029, Baseline= 2.3485, Δ=+1.5455 (+65.8%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 8000/1000000 — avg_reward=-17.8905, avg_welfare=-17.8905, avg_fairness=5.1179, ETA=15989.5m
+[Progress] Epoch 8100/1000000 — avg_reward=-17.9183, avg_welfare=-17.9183, avg_fairness=5.1152, ETA=15847.8m
+[Progress] Epoch 8200/1000000 — avg_reward=-17.9465, avg_welfare=-17.9465, avg_fairness=5.1125, ETA=15709.1m
+[Progress] Epoch 8300/1000000 — avg_reward=-17.9766, avg_welfare=-17.9766, avg_fairness=5.1099, ETA=15573.7m
+[Progress] Epoch 8400/1000000 — avg_reward=-18.0080, avg_welfare=-18.0080, avg_fairness=5.1074, ETA=15442.4m
+[Progress] Epoch 8500/1000000 — avg_reward=-18.0397, avg_welfare=-18.0397, avg_fairness=5.1049, ETA=15313.8m
+[Progress] Epoch 8600/1000000 — avg_reward=-18.0726, avg_welfare=-18.0726, avg_fairness=5.1024, ETA=15189.0m
+[Progress] Epoch 8700/1000000 — avg_reward=-18.1062, avg_welfare=-18.1062, avg_fairness=5.1001, ETA=15074.5m
+[Progress] Epoch 8800/1000000 — avg_reward=-18.1403, avg_welfare=-18.1403, avg_fairness=5.0978, ETA=14967.3m
+[Progress] Epoch 8900/1000000 — avg_reward=-18.1751, avg_welfare=-18.1751, avg_fairness=5.0955, ETA=14862.7m
+
+[Eval at epoch 9000]
+Eval Welfare: -73.6263
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-34.2177, Baseline=-14.8689, Δ=-19.3488 (-130.1%)
+avg_fairness_gap    : RL= 6.4527, Baseline= 3.5174, Δ=-2.9353 (-83.4%)
+avg_spread          : RL= 2.0812, Baseline= 0.9087, Δ=-1.1725 (-129.0%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-25.6837, Baseline=-42.7071, Δ=+17.0234 (+39.9%)
+avg_fairness_gap    : RL= 7.1918, Baseline=18.1682, Δ=+10.9764 (+60.4%)
+avg_spread          : RL= 1.8430, Baseline= 4.4862, Δ=+2.6433 (+58.9%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-43.2633, Baseline=-59.7059, Δ=+16.4426 (+27.5%)
+avg_fairness_gap    : RL= 8.9000, Baseline=16.8095, Δ=+7.9095 (+47.1%)
+avg_spread          : RL= 2.6719, Baseline= 3.8765, Δ=+1.2046 (+31.1%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 9000/1000000 — avg_reward=-18.2100, avg_welfare=-18.2100, avg_fairness=5.0933, ETA=15883.0m
+[Progress] Epoch 9100/1000000 — avg_reward=-18.2456, avg_welfare=-18.2456, avg_fairness=5.0911, ETA=15764.7m
+[Progress] Epoch 9200/1000000 — avg_reward=-18.2819, avg_welfare=-18.2819, avg_fairness=5.0890, ETA=15647.5m
+[Progress] Epoch 9300/1000000 — avg_reward=-18.3189, avg_welfare=-18.3189, avg_fairness=5.0869, ETA=15534.6m
+[Progress] Epoch 9400/1000000 — avg_reward=-18.3568, avg_welfare=-18.3568, avg_fairness=5.0849, ETA=15422.2m
+[Progress] Epoch 9500/1000000 — avg_reward=-18.3953, avg_welfare=-18.3953, avg_fairness=5.0829, ETA=15313.8m
+[Progress] Epoch 9600/1000000 — avg_reward=-18.4353, avg_welfare=-18.4353, avg_fairness=5.0809, ETA=15208.1m
+[Progress] Epoch 9700/1000000 — avg_reward=-18.4762, avg_welfare=-18.4762, avg_fairness=5.0790, ETA=15105.4m
+[Progress] Epoch 9800/1000000 — avg_reward=-18.5177, avg_welfare=-18.5177, avg_fairness=5.0772, ETA=15003.6m
+[Progress] Epoch 9900/1000000 — avg_reward=-18.5598, avg_welfare=-18.5598, avg_fairness=5.0753, ETA=14903.4m
+
+[Eval at epoch 10000]
+Eval Welfare: -14.0437
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-22.9813, Baseline=-64.2474, Δ=+41.2660 (+64.2%)
+avg_fairness_gap    : RL= 7.8564, Baseline=12.1516, Δ=+4.2952 (+35.3%)
+avg_spread          : RL= 1.8490, Baseline= 3.6376, Δ=+1.7885 (+49.2%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-22.2242, Baseline=-25.3418, Δ=+3.1176 (+12.3%)
+avg_fairness_gap    : RL= 5.6703, Baseline= 4.2163, Δ=-1.4540 (-34.5%)
+avg_spread          : RL= 1.4484, Baseline= 1.3178, Δ=-0.1306 (-9.9%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-62.7425, Baseline=-27.3671, Δ=-35.3754 (-129.3%)
+avg_fairness_gap    : RL=12.5785, Baseline= 9.3584, Δ=-3.2201 (-34.4%)
+avg_spread          : RL= 3.6800, Baseline= 2.1179, Δ=-1.5621 (-73.8%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 10000/1000000 — avg_reward=-18.6022, avg_welfare=-18.6022, avg_fairness=5.0735, ETA=15783.5m
+[Progress] Epoch 10100/1000000 — avg_reward=-18.6451, avg_welfare=-18.6451, avg_fairness=5.0718, ETA=15676.7m
+[Progress] Epoch 10200/1000000 — avg_reward=-18.6896, avg_welfare=-18.6896, avg_fairness=5.0700, ETA=15574.3m
+[Progress] Epoch 10300/1000000 — avg_reward=-18.7340, avg_welfare=-18.7340, avg_fairness=5.0683, ETA=15470.5m
+[Progress] Epoch 10400/1000000 — avg_reward=-18.7786, avg_welfare=-18.7786, avg_fairness=5.0667, ETA=15368.3m
+[Progress] Epoch 10500/1000000 — avg_reward=-18.8248, avg_welfare=-18.8248, avg_fairness=5.0651, ETA=15268.6m
+[Progress] Epoch 10600/1000000 — avg_reward=-18.8714, avg_welfare=-18.8714, avg_fairness=5.0635, ETA=15170.9m
+[Progress] Epoch 10700/1000000 — avg_reward=-18.9182, avg_welfare=-18.9182, avg_fairness=5.0619, ETA=15075.8m
+[Progress] Epoch 10800/1000000 — avg_reward=-18.9657, avg_welfare=-18.9657, avg_fairness=5.0603, ETA=14981.1m
+[Progress] Epoch 10900/1000000 — avg_reward=-19.0139, avg_welfare=-19.0139, avg_fairness=5.0588, ETA=14890.0m
+
+[Eval at epoch 11000]
+Eval Welfare: -27.4001
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-32.2693, Baseline=-28.1717, Δ=-4.0977 (-14.5%)
+avg_fairness_gap    : RL= 7.1839, Baseline= 6.3341, Δ=-0.8498 (-13.4%)
+avg_spread          : RL= 1.9138, Baseline= 1.7835, Δ=-0.1303 (-7.3%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-29.9202, Baseline=-51.1522, Δ=+21.2320 (+41.5%)
+avg_fairness_gap    : RL= 7.6509, Baseline= 9.1628, Δ=+1.5120 (+16.5%)
+avg_spread          : RL= 2.1314, Baseline= 2.8970, Δ=+0.7656 (+26.4%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-70.1747, Baseline=-18.0202, Δ=-52.1545 (-289.4%)
+avg_fairness_gap    : RL=19.0825, Baseline= 4.9727, Δ=-14.1098 (-283.7%)
+avg_spread          : RL= 4.3376, Baseline= 1.2303, Δ=-3.1073 (-252.6%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 11000/1000000 — avg_reward=-19.0639, avg_welfare=-19.0639, avg_fairness=5.0573, ETA=15675.6m
+[Progress] Epoch 11100/1000000 — avg_reward=-19.1154, avg_welfare=-19.1154, avg_fairness=5.0558, ETA=15579.4m
+[Progress] Epoch 11200/1000000 — avg_reward=-19.1680, avg_welfare=-19.1680, avg_fairness=5.0543, ETA=15484.0m
+[Progress] Epoch 11300/1000000 — avg_reward=-19.2223, avg_welfare=-19.2223, avg_fairness=5.0529, ETA=15391.8m
+[Progress] Epoch 11400/1000000 — avg_reward=-19.2779, avg_welfare=-19.2779, avg_fairness=5.0515, ETA=15299.6m
+[Progress] Epoch 11500/1000000 — avg_reward=-19.3346, avg_welfare=-19.3346, avg_fairness=5.0501, ETA=15208.3m
+[Progress] Epoch 11600/1000000 — avg_reward=-19.3919, avg_welfare=-19.3919, avg_fairness=5.0487, ETA=15119.1m
+[Progress] Epoch 11700/1000000 — avg_reward=-19.4497, avg_welfare=-19.4497, avg_fairness=5.0474, ETA=15031.5m
+[Progress] Epoch 11800/1000000 — avg_reward=-19.5083, avg_welfare=-19.5083, avg_fairness=5.0461, ETA=14946.2m
+[Progress] Epoch 11900/1000000 — avg_reward=-19.5679, avg_welfare=-19.5679, avg_fairness=5.0451, ETA=14862.5m
+
+[Eval at epoch 12000]
+Eval Welfare: -49.0864
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-32.2249, Baseline=-39.1723, Δ=+6.9475 (+17.7%)
+avg_fairness_gap    : RL= 8.3963, Baseline=13.5778, Δ=+5.1814 (+38.2%)
+avg_spread          : RL= 2.0947, Baseline= 3.0611, Δ=+0.9664 (+31.6%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-30.5694, Baseline=-36.0187, Δ=+5.4492 (+15.1%)
+avg_fairness_gap    : RL= 8.6719, Baseline= 6.1072, Δ=-2.5646 (-42.0%)
+avg_spread          : RL= 2.2768, Baseline= 1.9958, Δ=-0.2810 (-14.1%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-60.2982, Baseline=-15.5990, Δ=-44.6991 (-286.6%)
+avg_fairness_gap    : RL=10.6400, Baseline= 3.5230, Δ=-7.1170 (-202.0%)
+avg_spread          : RL= 3.3703, Baseline= 0.9081, Δ=-2.4622 (-271.1%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 12000/1000000 — avg_reward=-19.6280, avg_welfare=-19.6280, avg_fairness=5.0448, ETA=16826.1m
+[Progress] Epoch 12100/1000000 — avg_reward=-19.6884, avg_welfare=-19.6884, avg_fairness=5.0456, ETA=16723.9m
+[Progress] Epoch 12200/1000000 — avg_reward=-19.7497, avg_welfare=-19.7497, avg_fairness=5.0473, ETA=16622.6m
+[Progress] Epoch 12300/1000000 — avg_reward=-19.8122, avg_welfare=-19.8122, avg_fairness=5.0501, ETA=16523.8m
+[Progress] Epoch 12400/1000000 — avg_reward=-19.8748, avg_welfare=-19.8748, avg_fairness=5.0539, ETA=16426.3m
+[Progress] Epoch 12500/1000000 — avg_reward=-19.9381, avg_welfare=-19.9381, avg_fairness=5.0589, ETA=16330.0m
+[Progress] Epoch 12600/1000000 — avg_reward=-20.0033, avg_welfare=-20.0033, avg_fairness=5.0650, ETA=16235.3m
+[Progress] Epoch 12700/1000000 — avg_reward=-20.0700, avg_welfare=-20.0700, avg_fairness=5.0725, ETA=16143.3m
+[Progress] Epoch 12800/1000000 — avg_reward=-20.1384, avg_welfare=-20.1384, avg_fairness=5.0814, ETA=16051.9m
+[Progress] Epoch 12900/1000000 — avg_reward=-20.2090, avg_welfare=-20.2090, avg_fairness=5.0921, ETA=15962.1m
+
+[Eval at epoch 13000]
+Eval Welfare: -29.9988
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-43.7182, Baseline=-61.8248, Δ=+18.1067 (+29.3%)
+avg_fairness_gap    : RL=11.3738, Baseline=16.5648, Δ=+5.1910 (+31.3%)
+avg_spread          : RL= 2.7056, Baseline= 4.2259, Δ=+1.5203 (+36.0%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-48.3591, Baseline=-36.3982, Δ=-11.9609 (-32.9%)
+avg_fairness_gap    : RL= 7.8852, Baseline= 7.1132, Δ=-0.7720 (-10.9%)
+avg_spread          : RL= 2.3704, Baseline= 1.9357, Δ=-0.4347 (-22.5%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-62.7369, Baseline=-69.8301, Δ=+7.0932 (+10.2%)
+avg_fairness_gap    : RL=10.8178, Baseline=11.7893, Δ=+0.9715 (+8.2%)
+avg_spread          : RL= 3.0867, Baseline= 3.1289, Δ=+0.0422 (+1.3%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 13000/1000000 — avg_reward=-20.2802, avg_welfare=-20.2802, avg_fairness=5.1036, ETA=16547.6m
+[Progress] Epoch 13100/1000000 — avg_reward=-20.3524, avg_welfare=-20.3524, avg_fairness=5.1161, ETA=16455.2m
+[Progress] Epoch 13200/1000000 — avg_reward=-20.4264, avg_welfare=-20.4264, avg_fairness=5.1299, ETA=16365.0m
+[Progress] Epoch 13300/1000000 — avg_reward=-20.5020, avg_welfare=-20.5020, avg_fairness=5.1450, ETA=16275.5m
+[Progress] Epoch 13400/1000000 — avg_reward=-20.5786, avg_welfare=-20.5786, avg_fairness=5.1612, ETA=16187.1m
+[Progress] Epoch 13500/1000000 — avg_reward=-20.6557, avg_welfare=-20.6557, avg_fairness=5.1782, ETA=16100.2m
+[Progress] Epoch 13600/1000000 — avg_reward=-20.7345, avg_welfare=-20.7345, avg_fairness=5.1965, ETA=16014.8m
+[Progress] Epoch 13700/1000000 — avg_reward=-20.8153, avg_welfare=-20.8153, avg_fairness=5.2163, ETA=15930.7m
+[Progress] Epoch 13800/1000000 — avg_reward=-20.8970, avg_welfare=-20.8970, avg_fairness=5.2368, ETA=15848.7m
+[Progress] Epoch 13900/1000000 — avg_reward=-20.9801, avg_welfare=-20.9801, avg_fairness=5.2584, ETA=15766.1m
+
+[Eval at epoch 14000]
+Eval Welfare: -24.4733
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+
+Evaluating on non_orthogonal_users...
+
+
+============================================================
+RL Agent vs Baseline Comparison Report
+============================================================
+
+
+STANDARD
+----------------------------------------
+avg_welfare         : RL=-33.6627, Baseline=-36.7899, Δ=+3.1271 (+8.5%)
+avg_fairness_gap    : RL= 7.6170, Baseline=10.5349, Δ=+2.9179 (+27.7%)
+avg_spread          : RL= 2.2193, Baseline= 2.6344, Δ=+0.4151 (+15.8%)
+
+HETEROGENEOUS_CREATORS
+----------------------------------------
+avg_welfare         : RL=-32.9738, Baseline=-53.4208, Δ=+20.4470 (+38.3%)
+avg_fairness_gap    : RL=16.8866, Baseline=11.0888, Δ=-5.7978 (-52.3%)
+avg_spread          : RL= 3.8181, Baseline= 2.7872, Δ=-1.0309 (-37.0%)
+
+NON_ORTHOGONAL_USERS
+----------------------------------------
+avg_welfare         : RL=-56.4891, Baseline=-24.5556, Δ=-31.9335 (-130.0%)
+avg_fairness_gap    : RL=12.9792, Baseline= 6.2011, Δ=-6.7780 (-109.3%)
+avg_spread          : RL= 3.6501, Baseline= 1.6452, Δ=-2.0049 (-121.9%)
+
+
+============================================================ after every 1000 steps
+
+[Progress] Epoch 14000/1000000 — avg_reward=-21.0646, avg_welfare=-21.0646, avg_fairness=5.2812, ETA=16299.6m
+[Progress] Epoch 14100/1000000 — avg_reward=-21.1498, avg_welfare=-21.1498, avg_fairness=5.3047, ETA=16215.2m
+[Progress] Epoch 14200/1000000 — avg_reward=-21.2362, avg_welfare=-21.2362, avg_fairness=5.3292, ETA=16132.8m
+[Progress] Epoch 14300/1000000 — avg_reward=-21.3242, avg_welfare=-21.3242, avg_fairness=5.3552, ETA=16050.7m
+[Progress] Epoch 14400/1000000 — avg_reward=-21.4139, avg_welfare=-21.4139, avg_fairness=5.3826, ETA=15970.5m
+[Progress] Epoch 14500/1000000 — avg_reward=-21.5048, avg_welfare=-21.5048, avg_fairness=5.4109, ETA=15891.5m
+[Progress] Epoch 14600/1000000 — avg_reward=-21.5969, avg_welfare=-21.5969, avg_fairness=5.4403, ETA=15813.4m
+[Progress] Epoch 14700/1000000 — avg_reward=-21.6910, avg_welfare=-21.6910, avg_fairness=5.4711, ETA=15736.5m
+[Progress] Epoch 14800/1000000 — avg_reward=-21.7870, avg_welfare=-21.7870, avg_fairness=5.5031, ETA=15661.1m
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 306, in step
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 306, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2333, in _sum_dispatcher
+    def _sum_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 306, in step
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 306, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2333, in _sum_dispatcher
+    def _sum_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt

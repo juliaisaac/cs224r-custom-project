@@ -1,0 +1,62 @@
+{
+  "standard": {
+    "rl": {
+      "avg_welfare": -40.77100699681775,
+      "std_welfare": 5.750383926065049,
+      "final_welfare": -38.30405893328782,
+      "avg_fairness_gap": 11.198940181505023,
+      "final_fairness_gap": 11.9387533398143,
+      "avg_spread": 3.338934011773462,
+      "convergence_rate": 0.21191735329541705
+    },
+    "baseline": {
+      "avg_welfare": -118.13817455140571,
+      "std_welfare": 55.69410124423591,
+      "final_welfare": -216.78709867311397,
+      "avg_fairness_gap": 43.73614116790969,
+      "final_fairness_gap": 65.83164830368503,
+      "avg_spread": 11.337573469049614,
+      "convergence_rate": -1.5996483249109228
+    }
+  },
+  "heterogeneous_creators": {
+    "rl": {
+      "avg_welfare": -41.13709223491337,
+      "std_welfare": 5.239616024754755,
+      "final_welfare": -36.59116974353033,
+      "avg_fairness_gap": 7.554485643792082,
+      "final_fairness_gap": 7.674827822936998,
+      "avg_spread": 1.9765091481970716,
+      "convergence_rate": 0.17575348018234574
+    },
+    "baseline": {
+      "avg_welfare": -32.6611103173952,
+      "std_welfare": 4.11269156663374,
+      "final_welfare": -29.849703286942564,
+      "avg_fairness_gap": 11.915944952576863,
+      "final_fairness_gap": 11.437370273265579,
+      "avg_spread": 2.7050892431446774,
+      "convergence_rate": 0.1858617962109985
+    }
+  },
+  "non_orthogonal_users": {
+    "rl": {
+      "avg_welfare": -41.55023480294292,
+      "std_welfare": 4.8663233985440755,
+      "final_welfare": -40.56697847099912,
+      "avg_fairness_gap": 12.449998207617188,
+      "final_fairness_gap": 13.484205819289787,
+      "avg_spread": 3.3300448977806263,
+      "convergence_rate": -0.05634088310192152
+    },
+    "baseline": {
+      "avg_welfare": -66.87511992443856,
+      "std_welfare": 38.65594455691195,
+      "final_welfare": -150.59860481136607,
+      "avg_fairness_gap": 10.561513282539279,
+      "final_fairness_gap": 19.855555119136415,
+      "avg_spread": 3.0929118503600783,
+      "convergence_rate": -1.0027084948851954
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "os": "macOS-12.5.1-arm64-arm-64bit",
+  "python": "CPython 3.10.20",
+  "startedAt": "2026-05-26T00:47:03.802921Z",
+  "args": [
+    "--num-epochs",
+    "100000",
+    "--log-frequency",
+    "100",
+    "--eval-frequency",
+    "1000",
+    "--use-wandb",
+    "--wandb-project",
+    "custom-project",
+    "--wandb-run-name",
+    "run2"
+  ],
+  "program": "/Users/juliaisaac/cs224r-custom-project/train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/juliaisaac/cs224r-custom-project.git",
+    "commit": "59668c6b0cf61fa62c88c1fb970d0211119e4f17"
+  },
+  "email": "juliai@stanford.edu",
+  "root": "/Users/juliaisaac/cs224r-custom-project",
+  "host": "DN51s49k.SUNet",
+  "executable": "/Users/juliaisaac/miniconda3/envs/cs224r/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "245107195904",
+      "used": "244466565120"
+    }
+  },
+  "memory": {
+    "total": "8589934592"
+  },
+  "apple": {
+    "name": "Apple M1",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 7,
+    "memoryGb": 8,
+    "swapTotalBytes": "5368709120",
+    "ramTotalBytes": "8589934592",
+    "macModel": "MacBookAir10,1"
+  },
+  "writerId": "ryav8ydvy2tc23p28yndj928p47b8zz5"
+}

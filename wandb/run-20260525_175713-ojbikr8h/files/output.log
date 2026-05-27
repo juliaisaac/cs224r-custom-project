@@ -1,0 +1,47 @@
+WandB run initialized: project=custom-project, name=test-eval
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 1000000 epochs
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 257, in reach_equilibrium
+    improved = self._local_search_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 165, in _local_search_step
+    new_utility = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in _compute_creator_utility
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 99, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 257, in reach_equilibrium
+    improved = self._local_search_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 165, in _local_search_step
+    new_utility = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in _compute_creator_utility
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+KeyboardInterrupt

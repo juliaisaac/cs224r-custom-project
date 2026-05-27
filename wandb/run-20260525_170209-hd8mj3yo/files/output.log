@@ -1,0 +1,114 @@
+WandB run initialized: project=custom-project, name=run2
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 100000 epochs
+
+[Progress] Epoch 100/100000 — avg_reward=-30.7569, avg_welfare=-30.7569, avg_fairness=7.9387, ETA=1947.5m
+[Progress] Epoch 200/100000 — avg_reward=-31.3014, avg_welfare=-31.3014, avg_fairness=10.0550, ETA=1616.5m
+[Progress] Epoch 300/100000 — avg_reward=-30.9390, avg_welfare=-30.9390, avg_fairness=9.6830, ETA=1522.8m
+[Progress] Epoch 400/100000 — avg_reward=-31.4039, avg_welfare=-31.4039, avg_fairness=9.3922, ETA=1391.9m
+[Progress] Epoch 500/100000 — avg_reward=-32.8303, avg_welfare=-32.8303, avg_fairness=9.2325, ETA=1286.2m
+[Progress] Epoch 600/100000 — avg_reward=-34.3124, avg_welfare=-34.3124, avg_fairness=9.1330, ETA=1231.9m
+[Progress] Epoch 700/100000 — avg_reward=-36.0587, avg_welfare=-36.0587, avg_fairness=9.2694, ETA=1152.4m
+[Progress] Epoch 800/100000 — avg_reward=-38.1664, avg_welfare=-38.1664, avg_fairness=9.7705, ETA=1089.5m
+[Progress] Epoch 900/100000 — avg_reward=-40.3442, avg_welfare=-40.3442, avg_fairness=10.3993, ETA=1053.3m
+
+[Eval at epoch 1000]
+Eval Welfare: -22.4417
+
+[Progress] Epoch 1000/100000 — avg_reward=-42.4118, avg_welfare=-42.4118, avg_fairness=11.1907, ETA=1127.5m
+[Progress] Epoch 1100/100000 — avg_reward=-44.2066, avg_welfare=-44.2066, avg_fairness=11.5764, ETA=1079.1m
+[Progress] Epoch 1200/100000 — avg_reward=-46.2333, avg_welfare=-46.2333, avg_fairness=11.9773, ETA=1046.3m
+[Progress] Epoch 1300/100000 — avg_reward=-48.4762, avg_welfare=-48.4762, avg_fairness=12.4878, ETA=1011.2m
+[Progress] Epoch 1400/100000 — avg_reward=-50.7914, avg_welfare=-50.7914, avg_fairness=12.9952, ETA=981.2m
+[Progress] Epoch 1500/100000 — avg_reward=-53.1541, avg_welfare=-53.1541, avg_fairness=13.4765, ETA=957.1m
+[Progress] Epoch 1600/100000 — avg_reward=-55.5358, avg_welfare=-55.5358, avg_fairness=13.8976, ETA=934.4m
+[Progress] Epoch 1700/100000 — avg_reward=-57.7337, avg_welfare=-57.7337, avg_fairness=14.2692, ETA=921.4m
+[Progress] Epoch 1800/100000 — avg_reward=-59.7821, avg_welfare=-59.7821, avg_fairness=14.5995, ETA=915.2m
+[Progress] Epoch 1900/100000 — avg_reward=-61.6749, avg_welfare=-61.6749, avg_fairness=14.8950, ETA=907.1m
+
+[Eval at epoch 2000]
+Eval Welfare: -26.1558
+
+[Progress] Epoch 2000/100000 — avg_reward=-63.4371, avg_welfare=-63.4371, avg_fairness=15.1610, ETA=944.3m
+[Progress] Epoch 2100/100000 — avg_reward=-65.0905, avg_welfare=-65.0905, avg_fairness=15.4016, ETA=926.3m
+[Progress] Epoch 2200/100000 — avg_reward=-66.6350, avg_welfare=-66.6350, avg_fairness=15.6203, ETA=910.2m
+[Progress] Epoch 2300/100000 — avg_reward=-68.1098, avg_welfare=-68.1098, avg_fairness=15.8201, ETA=895.0m
+[Progress] Epoch 2400/100000 — avg_reward=-69.5308, avg_welfare=-69.5308, avg_fairness=16.0032, ETA=884.5m
+[Progress] Epoch 2500/100000 — avg_reward=-70.9071, avg_welfare=-70.9071, avg_fairness=16.1716, ETA=873.8m
+[Progress] Epoch 2600/100000 — avg_reward=-72.2146, avg_welfare=-72.2146, avg_fairness=16.3271, ETA=860.1m
+[Progress] Epoch 2700/100000 — avg_reward=-73.4253, avg_welfare=-73.4253, avg_fairness=16.4711, ETA=849.5m
+[Progress] Epoch 2800/100000 — avg_reward=-74.5495, avg_welfare=-74.5495, avg_fairness=16.6048, ETA=837.9m
+[Progress] Epoch 2900/100000 — avg_reward=-75.5961, avg_welfare=-75.5961, avg_fairness=16.7292, ETA=827.2m
+
+[Eval at epoch 3000]
+Eval Welfare: -29.4059
+
+[Progress] Epoch 3000/100000 — avg_reward=-76.5730, avg_welfare=-76.5730, avg_fairness=16.8454, ETA=853.4m
+[Progress] Epoch 3100/100000 — avg_reward=-77.4869, avg_welfare=-77.4869, avg_fairness=16.9541, ETA=843.4m
+[Progress] Epoch 3200/100000 — avg_reward=-78.3436, avg_welfare=-78.3436, avg_fairness=17.0560, ETA=836.3m
+[Progress] Epoch 3300/100000 — avg_reward=-79.1484, avg_welfare=-79.1484, avg_fairness=17.1517, ETA=826.9m
+[Progress] Epoch 3400/100000 — avg_reward=-79.9059, avg_welfare=-79.9059, avg_fairness=17.2417, ETA=817.6m
+[Progress] Epoch 3500/100000 — avg_reward=-80.6201, avg_welfare=-80.6201, avg_fairness=17.3267, ETA=808.7m
+[Progress] Epoch 3600/100000 — avg_reward=-81.3972, avg_welfare=-81.3972, avg_fairness=17.4071, ETA=801.0m
+[Progress] Epoch 3700/100000 — avg_reward=-82.2924, avg_welfare=-82.2924, avg_fairness=17.5060, ETA=795.2m
+[Progress] Epoch 3800/100000 — avg_reward=-83.2558, avg_welfare=-83.2558, avg_fairness=17.6494, ETA=792.8m
+[Progress] Epoch 3900/100000 — avg_reward=-84.2454, avg_welfare=-84.2454, avg_fairness=17.8097, ETA=787.1m
+
+[Eval at epoch 4000]
+Eval Welfare: -20.2667
+
+[Progress] Epoch 4000/100000 — avg_reward=-85.2302, avg_welfare=-85.2302, avg_fairness=17.9619, ETA=810.0m
+[Progress] Epoch 4100/100000 — avg_reward=-86.2019, avg_welfare=-86.2019, avg_fairness=18.1067, ETA=805.1m
+[Progress] Epoch 4200/100000 — avg_reward=-87.1679, avg_welfare=-87.1679, avg_fairness=18.2446, ETA=799.4m
+[Progress] Epoch 4300/100000 — avg_reward=-88.1370, avg_welfare=-88.1370, avg_fairness=18.3760, ETA=794.4m
+[Progress] Epoch 4400/100000 — avg_reward=-89.0941, avg_welfare=-89.0941, avg_fairness=18.5015, ETA=789.5m
+[Progress] Epoch 4500/100000 — avg_reward=-90.0490, avg_welfare=-90.0490, avg_fairness=18.6215, ETA=785.1m
+[Progress] Epoch 4600/100000 — avg_reward=-90.9910, avg_welfare=-90.9910, avg_fairness=18.7362, ETA=780.0m
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 403, in <module>
+    # Evaluation on multiple environments and reward types
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 316, in run_comparison
+    avg_reward = avg_welfare = avg_fairness = 0.0
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    new_weights = new_weights / (np.sum(new_weights) + 1e-8)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 290, in step
+    self.creators[i].utility = self._compute_creator_utility(i)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in _compute_creator_utility
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 69, in _wrapreduction
+    def _wrapreduction(obj, ufunc, method, axis, dtype, out, **kwargs):
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 403, in <module>
+    # Evaluation on multiple environments and reward types
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 316, in run_comparison
+    avg_reward = avg_welfare = avg_fairness = 0.0
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 109, in train_ppo_agent
+    next_state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 94, in step
+    new_weights = new_weights / (np.sum(new_weights) + 1e-8)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 290, in step
+    self.creators[i].utility = self._compute_creator_utility(i)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in _compute_creator_utility
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 140, in <listcomp>
+    [self._compute_relevance(self.creators[i].position, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 69, in _wrapreduction
+    def _wrapreduction(obj, ufunc, method, axis, dtype, out, **kwargs):
+KeyboardInterrupt

@@ -1,0 +1,22 @@
+{
+  "episode_rewards": [
+    -4957.488607517427
+  ],
+  "episode_welfares": [
+    -49.57488607517427
+  ],
+  "episode_fairness_gaps": [
+    11.121714139260414
+  ],
+  "eval_results": {
+    "100": {
+      "avg_welfare": -20.478263653692377,
+      "std_welfare": 11.965871924499838,
+      "final_welfare": -16.835831034365633,
+      "avg_fairness_gap": 6.731465144274645,
+      "final_fairness_gap": 10.573985587334986,
+      "avg_spread": 1.7805602689168678,
+      "convergence_rate": 0.8257595853682872
+    }
+  }
+}

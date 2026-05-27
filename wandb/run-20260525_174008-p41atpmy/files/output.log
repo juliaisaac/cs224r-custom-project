@@ -1,0 +1,76 @@
+WandB run initialized: project=custom-project, name=test-eval
+
+Training PPO Agent
+Environment: standard
+Reward Type: R1
+State Dim: 62, Action Dim: 18
+Training for 1000000 epochs
+
+
+[Eval at epoch 1000]
+Eval Welfare: -35.4827
+
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating on standard...
+
+Evaluating on heterogeneous_creators...
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 247, in train_ppo_agent
+    comp = ComparisonEvaluator.compare_on_environment(
+  File "/Users/juliaisaac/cs224r-custom-project/evaluation.py", line 204, in compare_on_environment
+    baseline_metrics = ComparisonEvaluator.evaluate_baseline(
+  File "/Users/juliaisaac/cs224r-custom-project/evaluation.py", line 167, in evaluate_baseline
+    state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 97, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 259, in reach_equilibrium
+    improved = self._gradient_following_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 199, in _gradient_following_step
+    utility_minus = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 136, in _compute_creator_utility
+    relevance = self._compute_relevance(creator_pos, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 69, in _wrapreduction
+    def _wrapreduction(obj, ufunc, method, axis, dtype, out, **kwargs):
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 473, in <module>
+    run_comparison(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 386, in run_comparison
+    train_stats = train_ppo_agent(
+  File "/Users/juliaisaac/cs224r-custom-project/train.py", line 247, in train_ppo_agent
+    comp = ComparisonEvaluator.compare_on_environment(
+  File "/Users/juliaisaac/cs224r-custom-project/evaluation.py", line 204, in compare_on_environment
+    baseline_metrics = ComparisonEvaluator.evaluate_baseline(
+  File "/Users/juliaisaac/cs224r-custom-project/evaluation.py", line 167, in evaluate_baseline
+    state, reward, done, info = env.step(action)
+  File "/Users/juliaisaac/cs224r-custom-project/environment.py", line 97, in step
+    outcome = self.simulator.step(new_weights)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 293, in step
+    self.reach_equilibrium()
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 259, in reach_equilibrium
+    improved = self._gradient_following_step(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 199, in _gradient_following_step
+    utility_minus = self._compute_creator_utility(creator_idx)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 136, in _compute_creator_utility
+    relevance = self._compute_relevance(creator_pos, user_group.centroid)
+  File "/Users/juliaisaac/cs224r-custom-project/simulator.py", line 102, in _compute_relevance
+    return -np.sum((creator_pos - group_centroid) ** 2)
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 2466, in sum
+    return _wrapreduction(
+  File "/Users/juliaisaac/miniconda3/envs/cs224r/lib/python3.10/site-packages/numpy/_core/fromnumeric.py", line 69, in _wrapreduction
+    def _wrapreduction(obj, ufunc, method, axis, dtype, out, **kwargs):
+KeyboardInterrupt
